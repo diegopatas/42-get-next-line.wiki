@@ -23,13 +23,7 @@ Aliases:
 ```mermaid
 	graph TD
 
-	call_GNL(["call GNL"]) 
-	first_scanning{First scanning?}
-	found_eol{Found end of line?}
-	c1(( ))
-	c2(( ))
-	c3(( ))
-	cf(( ))
+
 
 	call_GNL --> 
 	first_scanning --> c1
@@ -59,5 +53,11 @@ Aliases:
 
 	ID:202205060919
 
-%%[[]]%%
+%%[[]]  	call_GNL(["call GNL"]) 
+	first_scanning{First scanning?}
+	found_eol{Found end of line?}
+	c1(( ))
+	c2(( ))
+	c3(( ))
+	cf(( )) %%
 
